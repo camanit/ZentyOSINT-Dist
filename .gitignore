@@ -1,0 +1,7 @@
+# Runtime data & licenses
+data/
+*.db
+*.db-wal
+*.db-shm
+license.lic
+*.log
